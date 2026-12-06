@@ -29,4 +29,4 @@ npm run check      # checks the built site: links, anchors, metadata, image alt 
 
 ## Adding an app
 
-Add an entry to `src/_data/apps.json`, then a folder under `src/apps/` following Rooklet or Games for Gramma. Only link to a store or download page that a member of the public can actually install from. Run `npm run build && npm run check` and look at the pages at phone and desktop widths in both themes before publishing.
+Add an entry to `src/_data/apps.json`, then a folder under `src/apps/` following Games for Gramma. Only link to a store or download page that a member of the public can actually install from. Run `npm run build && npm run check` and look at the pages at phone and desktop widths in both themes before publishing.

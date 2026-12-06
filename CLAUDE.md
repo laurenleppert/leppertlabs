@@ -12,9 +12,9 @@ Eleventy 2 + Nunjucks → GitHub Pages, custom domain via `CNAME`. See README fo
 ## Products (as of 6 December 2026)
 
 - **Coastory**: released on iOS and Android. Link to `https://coastory.app/get` and its existing support and policy pages. Do not edit coastory.app, change its contact arrangements (`support@coastory.app`), or announce Coastory Gold, prices, or dates.
-- **Rooklet**: beta on iOS (TestFlight) and Android (Google Group, then Play testing). Not launched. Beta URLs live in `src/apps/rooklet/rooklet.json`.
-- **Games for Gramma**: free, no ads or in-app purchases, Android 8.0+, in Google Play closed testing. **No download button** until a public install link exists.
-- Do not announce other unfinished or private projects. No invented ratings, download counts, testimonials, awards, or features.
+- **Rooklet** is deliberately **not** on this site (Lauren, 6 December 2026: unlikely to be released). Its pages stay on laurenleppert.com. Do not add it back without asking.
+- **Games for Gramma**: present it modestly; Coastory is the flagship. Free, no ads or in-app purchases, Android 8.0+, in Google Play closed testing. **No download button** until a public install link exists.
+- Other projects are under wraps until Lauren says they are ready. Do not announce them. No invented ratings, download counts, testimonials, awards, or features.
 
 ## Contact details
 

@@ -19,41 +19,21 @@
     "screenshotWidth": 660,
     "screenshotHeight": 1319,
     "screenshotAlt": "A Coastory profile, with coaster credits, parks visited, and favorite rides",
-    "primary": { "label": "Get Coastory", "url": "https://coastory.app/get" },
-    "home": { "label": "Visit coastory.app", "url": "https://coastory.app/" },
+    "primary": {
+      "label": "Get Coastory",
+      "url": "https://coastory.app/get"
+    },
+    "home": {
+      "label": "Visit coastory.app",
+      "url": "https://coastory.app/"
+    },
     "supportUrl": "https://coastory.app/support/",
     "privacyUrl": "https://coastory.app/privacy/",
     "external": true
   },
   {
-    "slug": "rooklet",
-    "number": "02",
-    "name": "Rooklet",
-    "tagline": "A little room for your day.",
-    "kind": "Day planner",
-    "status": "In beta",
-    "statusKind": "beta",
-    "platforms": "iOS and Android",
-    "summary": "A day-planning app for tasks, habits, meals, and movement. Capture something now, give it a rough week or month, or choose an exact day.",
-    "points": [
-      "Capture a task first and decide the details later.",
-      "Plan roughly by week or month, or pick an exact date.",
-      "Add habits, meals, and movement only if they help."
-    ],
-    "icon": "/images/apps/rooklet-icon.png",
-    "screenshot": "/images/apps/rooklet-today-2026-09-15.jpg",
-    "screenshotWidth": 660,
-    "screenshotHeight": 1434,
-    "screenshotAlt": "Rooklet’s Today view, with a daily plan and example tasks",
-    "primary": { "label": "Join the beta", "url": "/apps/rooklet/#beta" },
-    "home": { "label": "About Rooklet", "url": "/apps/rooklet/" },
-    "supportUrl": "/apps/rooklet/support/",
-    "privacyUrl": "/apps/rooklet/privacy/",
-    "external": false
-  },
-  {
     "slug": "games-for-gramma",
-    "number": "03",
+    "number": "02",
     "name": "Games for Gramma",
     "tagline": "Familiar games, nothing in the way.",
     "kind": "Game collection",
@@ -72,7 +52,10 @@
     "screenshotHeight": 1299,
     "screenshotAlt": "The Games for Gramma game shelf, with Solitaire, Picture Pairs, Five Dice, Checkers, Word Search, Crossword, Go Fish, and Coloring Book",
     "primary": null,
-    "home": { "label": "About the games", "url": "/apps/games-for-gramma/" },
+    "home": {
+      "label": "About the games",
+      "url": "/apps/games-for-gramma/"
+    },
     "supportUrl": "/apps/games-for-gramma/support/",
     "privacyUrl": "/apps/games-for-gramma/privacy/",
     "external": false

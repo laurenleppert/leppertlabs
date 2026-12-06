@@ -37,17 +37,15 @@ The apex has no A record today, so adding these does not replace anything. The `
 Check each of these over HTTPS, on a phone and a computer:
 
 - `https://leppertlabs.com/` and `https://www.leppertlabs.com/` (should land on the apex)
-- `/apps/rooklet/`, `/apps/rooklet/#ios-beta`, `/apps/rooklet/#android-beta`, `/apps/rooklet/support/`, `/apps/rooklet/privacy/`
 - `/apps/games-for-gramma/` and its `support/` and `privacy/`
 - `/support/`, `/privacy/`, `/privacy/#website`, a made-up path for the 404 page
-- Every outbound link on the Rooklet beta panels and the Coastory links
+- The Coastory links (`coastory.app/get`, support, privacy) and the link to laurenleppert.com
 - Send a test email to `lauren@leppertlabs.com` from another account, and confirm mail to the domain still arrives (MX untouched)
 
 ## 5. Merge the personal-site branch
 
 1. In `/Users/velocicoder/Repos/laurenleppert`, review and merge `claude/labs-connection` into `main`, then push. The existing workflow publishes it.
-2. Open `https://laurenleppert.com/apps/rooklet/`, `/apps/rooklet/#ios-beta`, `/apps/rooklet/support/` and `/apps/rooklet/privacy/` and confirm each lands on the matching Labs page.
-3. Update the Rooklet privacy and support URLs in Google Play Console (and App Store Connect if set) to the Labs URLs.
+2. Check that the homepage links to Leppert Labs and Coastory resolve, and that `/apps/rooklet/`, `/apps/rooklet/support/` and `/apps/rooklet/privacy/` still load as before.
 
 ## Later: website ownership for the Google Play organization conversion
 

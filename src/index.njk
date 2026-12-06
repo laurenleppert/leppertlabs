@@ -21,15 +21,16 @@ jsonld:
       <div class="hero-copy">
         <p class="eyebrow">Independent apps and games</p>
         <h1>Made for someone, then made for you.</h1>
-        <p class="hero-lede">Leppert Labs is a one-person studio. Lauren Leppert designs, builds, tests, and looks after every app here, and each one started with someone specific: a coaster fan keeping count, a planner who wanted more room, and a gramma who wanted her Solitaire without the ads.</p>
+        <p class="hero-lede">Leppert Labs is a one-person studio. Lauren Leppert designs, builds, tests, and looks after every app here, and each one started with someone specific: a coaster fan keeping count, or a gramma who wanted her Solitaire without the ads.</p>
         <div class="actions">
           <a class="button button-light" href="#apps">See the apps</a>
           <a class="button button-ghost" href="/support/">Get support</a>
         </div>
       </div>
       <div class="hero-art" aria-hidden="true">
-        {% for app in apps %}
-        <div class="phone phone-{{ loop.index }}"><img src="{{ app.screenshot }}" alt="" width="{{ app.screenshotWidth }}" height="{{ app.screenshotHeight }}" {% if loop.index > 1 %}loading="lazy" {% endif %}decoding="async"></div>
+        {# Coastory is the flagship, so it sits in front: the last phone drawn is on top. #}
+        {% for app in apps | reverse %}
+        <div class="phone phone-{{ loop.index }}"><img src="{{ app.screenshot }}" alt="" width="{{ app.screenshotWidth }}" height="{{ app.screenshotHeight }}" decoding="async"></div>
         {% endfor %}
       </div>
     </div>
@@ -39,7 +40,7 @@ jsonld:
     <div class="wrap">
       <div class="section-head">
         <p class="eyebrow">The collection</p>
-        <h2 id="apps-title">Three apps, each with its own job.</h2>
+        <h2 id="apps-title">Two apps so far, each with its own job.</h2>
       </div>
       {% for app in apps %}
       <article class="app-row app-{{ app.slug }}" aria-labelledby="{{ app.slug }}-name">
