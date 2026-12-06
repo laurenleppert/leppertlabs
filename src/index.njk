@@ -16,44 +16,29 @@ jsonld:
     url: "https://laurenleppert.com/"
 ---
 <main id="main" tabindex="-1">
-  <section class="hero">
+  <section class="hero hero-quiet">
     <div class="wrap hero-inner">
       <div class="hero-copy">
-        <p class="eyebrow">Independent apps and games</p>
-        <h1>Made for someone, then made for you.</h1>
-        <p class="hero-lede">Leppert Labs is a one-person studio. Lauren Leppert designs, builds, tests, and looks after every app here, and each one started with someone specific: a coaster fan keeping count, or a gramma who wanted her Solitaire without the ads.</p>
-        <div class="actions">
-          <a class="button button-light" href="#apps">See the apps</a>
-          <a class="button button-ghost" href="/support/">Get support</a>
-        </div>
-      </div>
-      <div class="hero-art" aria-hidden="true">
-        {# Coastory is the flagship, so it sits in front: the last phone drawn is on top. #}
-        {% for app in apps | reverse %}
-        <div class="phone phone-{{ loop.index }}"><img src="{{ app.screenshot }}" alt="" width="{{ app.screenshotWidth }}" height="{{ app.screenshotHeight }}" decoding="async"></div>
-        {% endfor %}
+        <h1>Small apps, made with care.</h1>
+        <p class="hero-lede">I’m Lauren Leppert. I make apps in my own time, each one for something or someone I care about: roller coasters, and a gramma who wanted her Solitaire without the ads.</p>
       </div>
     </div>
   </section>
 
   <section id="apps" class="collection" aria-labelledby="apps-title">
     <div class="wrap">
-      <div class="section-head">
-        <p class="eyebrow">The collection</p>
-        <h2 id="apps-title">Two apps so far, each with its own job.</h2>
-      </div>
-      {% for app in apps %}
+      <h2 id="apps-title" class="visually-hidden">Apps</h2>
+      {% for app in apps %}{% if loop.first %}
       <article class="app-row app-{{ app.slug }}" aria-labelledby="{{ app.slug }}-name">
         <div class="app-stage">
-          <span class="specimen" aria-hidden="true">No. {{ app.number }}</span>
           <p class="stage-tagline" aria-hidden="true">{{ app.tagline }}</p>
           <figure class="phone">
-            <img src="{{ app.screenshot }}" alt="{{ app.screenshotAlt }}" width="{{ app.screenshotWidth }}" height="{{ app.screenshotHeight }}" loading="lazy" decoding="async">
+            <img src="{{ app.screenshot }}" alt="{{ app.screenshotAlt }}" width="{{ app.screenshotWidth }}" height="{{ app.screenshotHeight }}" decoding="async">
           </figure>
         </div>
         <div class="app-info">
           <div class="app-title">
-            <img class="app-icon" src="{{ app.icon }}" alt="" width="64" height="64" loading="lazy">
+            <img class="app-icon" src="{{ app.icon }}" alt="" width="64" height="64">
             <div>
               <h3 id="{{ app.slug }}-name">{{ app.name }}</h3>
               <p class="app-kind">{{ app.kind }}</p>
@@ -68,24 +53,31 @@ jsonld:
             {% if app.primary %}<a class="button" href="{{ app.primary.url }}">{{ app.primary.label }}</a>{% endif %}
             <a class="button {% if app.primary %}button-quiet{% endif %}" href="{{ app.home.url }}">{{ app.home.label }}{% if app.external %} <span class="visually-hidden">(on coastory.app)</span>{% endif %}</a>
           </div>
-          {% if not app.primary %}<p class="app-note">Not available for public download yet.</p>{% endif %}
           <p class="app-meta"><a href="{{ app.supportUrl }}">{{ app.name }} support</a><a href="{{ app.privacyUrl }}">{{ app.name }} privacy policy</a></p>
         </div>
       </article>
-      {% endfor %}
+      {% else %}
+      <article class="app-card app-{{ app.slug }}" aria-labelledby="{{ app.slug }}-name">
+        <div class="app-title">
+          <img class="app-icon" src="{{ app.icon }}" alt="" width="56" height="56" loading="lazy">
+          <div>
+            <h3 id="{{ app.slug }}-name">{{ app.name }}</h3>
+            <p class="status status-{{ app.statusKind }}"><span class="status-dot" aria-hidden="true"></span>{{ app.status }}</p>
+          </div>
+        </div>
+        <p class="app-summary">{{ app.summary }}{% if not app.primary %} Not available for public download yet.{% endif %}</p>
+        <p class="app-meta"><a href="{{ app.home.url }}">{{ app.home.label }}</a><a href="{{ app.supportUrl }}">Support</a><a href="{{ app.privacyUrl }}">Privacy policy</a></p>
+      </article>
+      {% endif %}{% endfor %}
     </div>
   </section>
 
   <section id="about" class="about" aria-labelledby="about-title">
     <div class="wrap about-inner">
-      <div>
-        <p class="eyebrow">About</p>
-        <h2 id="about-title">One person, start to finish.</h2>
-      </div>
+      <h2 id="about-title">Who’s behind it</h2>
       <div class="about-copy">
-        <p>Leppert Labs LLC is Lauren Leppert’s company. She has spent more than a decade in software quality, so testing is part of how each app gets made, not a step tacked on at the end.</p>
-        <p>There is no team behind the curtain. The person who reads your email about an app is the person who built it.</p>
-        <a class="text-link" href="{{ site.founderUrl }}">More about Lauren at laurenleppert.com</a>
+        <p>Leppert Labs LLC is just me. The person who reads your email about an app is the person who made it.</p>
+        <a class="text-link" href="{{ site.founderUrl }}">More about me at laurenleppert.com</a>
       </div>
     </div>
   </section>
@@ -94,7 +86,7 @@ jsonld:
     <div class="wrap contact-inner">
       <div>
         <h2 id="contact-title">Question about an app?</h2>
-        <p>Email is the best way to reach Leppert Labs. Include the app name and what happened, and Lauren will take a look.</p>
+        <p>Email is the best way to reach me. Include the app name and what happened.</p>
       </div>
       <div class="actions">
         <a class="button" href="mailto:{{ site.email }}">{{ site.email }}</a>

@@ -15,7 +15,7 @@ npm run check      # checks the built site: links, anchors, metadata, image alt 
 
 | Location | Purpose |
 | --- | --- |
-| `src/index.njk` | Home: hero, app collection, about, contact |
+| `src/index.njk` | Home, a quiet storefront: short first-person intro, Coastory featured, Games for Gramma as a compact card, a one-line about, contact |
 | `src/apps/<slug>/` | Product page, `support/`, `privacy/`, and a directory data file |
 | `src/support/`, `src/privacy/` | Support index with company contact details; privacy index and website notice |
 | `src/_data/site.json` | Name, legal name, email, phone, correspondence address, URLs |

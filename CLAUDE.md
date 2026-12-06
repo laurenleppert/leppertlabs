@@ -34,3 +34,7 @@ Eleventy 2 + Nunjucks → GitHub Pages, custom domain via `CNAME`. See README fo
 
 - Do not push, publish, or change DNS without Lauren’s explicit go-ahead. Pushing to `main` deploys.
 - Leave email DNS (MX, SPF, DKIM, DMARC) untouched.
+
+## Homepage tone (6 December 2026)
+
+Lauren chose a "quiet storefront": products for general consumers, made in her own time, with a little first-person voice. Keep it modest and lean. Nothing may suggest the studio is for hire, a team, or connected to her day job. Coastory is the featured row; Games for Gramma is a compact card until it is publicly installable.

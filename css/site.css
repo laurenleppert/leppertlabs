@@ -182,6 +182,12 @@ ul, ol { padding-left: 1.25em; }
   .hero-art .phone-2 { bottom: -60px; }
 }
 
+/* Quiet, text-only hero */
+.hero-quiet .hero-inner { padding-block: 56px 60px; min-height: 0; grid-template-columns: minmax(0, 1fr); }
+.hero-quiet .hero-copy { padding-bottom: 0; }
+.hero-quiet h1 { max-width: 16ch; }
+@media (min-width: 900px) { .hero-quiet .hero-inner { padding-block: 88px 92px; } }
+
 /* Phones */
 .phone {
   margin: 0; border-radius: 30px; border: 7px solid #0e0918; background: #0e0918;
@@ -193,6 +199,14 @@ ul, ol { padding-left: 1.25em; }
 .section-head { max-width: 40rem; margin-bottom: 2rem; }
 .section-head p { color: var(--muted); font-size: 1.1rem; }
 .collection { padding-block: 72px 32px; }
+
+/* Secondary app card */
+.app-card { background: var(--surface); border: 2px solid var(--line); border-radius: var(--radius); padding: 22px 24px; max-width: 46rem; margin-bottom: 40px; }
+.app-card .app-title { margin-bottom: 10px; }
+.app-card .app-title h3 { font-size: 1.5rem; }
+.app-card .status { margin: 4px 0 0; }
+.app-card .app-summary { margin-bottom: 0; }
+.app-card .app-meta { margin-top: 0.5rem; }
 
 /* App rows */
 .app-row { display: grid; gap: 24px; margin-bottom: 72px; }
