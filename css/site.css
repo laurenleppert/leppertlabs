@@ -200,6 +200,13 @@ ul, ol { padding-left: 1.25em; }
 .section-head p { color: var(--muted); font-size: 1.1rem; }
 .collection { padding-block: 72px 32px; }
 
+/* Homepage shelf heading, in place of a hero */
+.collection-lead { padding-top: 48px; }
+.shelf-head { max-width: 40rem; margin-bottom: 2.5rem; }
+.shelf-head h1 { font-size: clamp(2.2rem, 5vw, 3.2rem); margin: 0 0 0.5rem; }
+.shelf-head p { color: var(--muted); font-size: 1.15rem; margin: 0; }
+@media (min-width: 860px) { .collection-lead { padding-top: 64px; } }
+
 /* Secondary app card */
 .app-card { background: var(--surface); border: 2px solid var(--line); border-radius: var(--radius); padding: 22px 24px; max-width: 46rem; margin-bottom: 40px; }
 .app-card .app-title { margin-bottom: 10px; }

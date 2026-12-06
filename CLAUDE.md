@@ -7,7 +7,7 @@ Eleventy 2 + Nunjucks → GitHub Pages, custom domain via `CNAME`. See README fo
 - **Leppert Labs** is the customer-facing brand; **Leppert Labs LLC** is the legal name (an Ohio LLC). It is one person, Lauren Leppert. Never invent a team.
 - It markets **only Lauren’s own apps and games**. No freelance, QA consulting, client development, agency positioning, availability banners, or hire-me copy. Do not mention employer-related reasons for the company.
 - The Apple and Google store accounts have **not** been converted to the company. The App Store lists Lauren Leppert; Google Play lists Velocicoder. Do not imply otherwise.
-- Policies say the apps are “made by Lauren Leppert, the developer behind Leppert Labs”. Who the legal operator/controller is remains an open question for Lauren; do not quietly rewrite responsibility.
+- Policies say the apps are “made by Lauren Leppert, the developer behind Leppert Labs”. Lauren decided on 6 December 2026: Games for Gramma launches on her personal Play account (like Coastory today), so the app policies keep naming Lauren Leppert for now. When she converts the Play account to a commercial account under Leppert Labs LLC, switch the app policies to name Leppert Labs LLC (see docs/release.md).
 
 ## Products (as of 6 December 2026)
 
@@ -37,4 +37,4 @@ Eleventy 2 + Nunjucks → GitHub Pages, custom domain via `CNAME`. See README fo
 
 ## Homepage tone (6 December 2026)
 
-Lauren chose a "quiet storefront": products for general consumers, made in her own time, with a little first-person voice. Keep it modest and lean. Nothing may suggest the studio is for hire, a team, or connected to her day job. Coastory is the featured row; Games for Gramma is a compact card until it is publicly installable.
+Lauren chose a "quiet storefront": products for general consumers, made in her own time, with a little first-person voice. Keep it modest and lean. Nothing may suggest the studio is for hire, a team, or connected to her day job. Coastory is the featured row; Games for Gramma is a compact card until it is publicly installable. Lauren rejected the purple grid hero and any self-introduction or justification on the homepage: it opens straight on an “Apps and games” shelf. There is no About section; the footer line is enough.

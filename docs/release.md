@@ -56,3 +56,12 @@ Not done, and not part of this project. When you convert the Play developer acco
 3. Add that TXT record at the DNS host alongside the existing records (it does not affect mail), then press **Verify**.
 4. Keep the TXT record in place permanently; removing it un-verifies the property.
 5. In the Play Console conversion flow, give `https://leppertlabs.com` as the website. Google's current requirements may differ from this outline, so read the Play Console help page at the time.
+
+## After the Play account converts to Leppert Labs LLC
+
+Games for Gramma launches on Lauren’s personal Google Play account, as Coastory is today, so the app privacy policies name Lauren Leppert for now. Shortly after launch Lauren plans to convert to a commercial Play account under Leppert Labs LLC. When that happens:
+
+1. Change `src/apps/games-for-gramma/privacy/index.md` to say the app is provided by Leppert Labs LLC, and drop the “listed under the developer name Velocicoder” line once the store listing shows the new name.
+2. Update the developer-name note on `/support/` to match the store.
+3. Update Gramma’s in-app `privacy.html` in its own repo (separate task; see `docs/url-map.md`).
+4. Coastory’s policy lives on coastory.app and is changed only with Lauren’s separate say-so.
