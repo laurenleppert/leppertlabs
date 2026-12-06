@@ -1,6 +1,6 @@
 # Release steps
 
-Nothing below has been done. Leppert Labs goes live first; the personal-site branch merges only after every Labs URL it points to has been checked.
+Status (2026-12-06): step 1 done (repo pushed, Pages deploying from Actions) and the custom domain is set in the repository. Waiting on the DNS records in step 2, then HTTPS, verification and the personal-site merge. Leppert Labs goes live first; the personal-site branch merges only after every Labs URL it points to has been checked.
 
 ## 1. Publish Leppert Labs
 
