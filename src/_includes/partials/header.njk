@@ -1,0 +1,15 @@
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="wordmark" href="/" aria-label="Leppert Labs, home">
+      {% include "partials/mark.njk" %}<span>Leppert Labs</span>
+    </a>
+    <nav aria-label="Main">
+      <ul class="nav-list">
+        <li><a href="/#apps"{% if navSection == "apps" %} aria-current="true"{% endif %}>Apps</a></li>
+        <li><a href="/#about">About</a></li>
+        <li><a href="/support/"{% if page.url == "/support/" %} aria-current="page"{% endif %}>Support</a></li>
+        <li><a href="/privacy/"{% if page.url == "/privacy/" %} aria-current="page"{% endif %}>Privacy</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>

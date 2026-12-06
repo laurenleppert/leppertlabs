@@ -1,0 +1,104 @@
+---
+layout: layouts/base.njk
+bodyClass: home
+navSection: apps
+jsonld:
+  "@context": "https://schema.org"
+  "@type": "Organization"
+  name: "Leppert Labs LLC"
+  alternateName: "Leppert Labs"
+  url: "https://leppertlabs.com/"
+  logo: "https://leppertlabs.com/images/apple-touch-icon.png"
+  email: "lauren@leppertlabs.com"
+  founder:
+    "@type": "Person"
+    name: "Lauren Leppert"
+    url: "https://laurenleppert.com/"
+---
+<main id="main" tabindex="-1">
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <div class="hero-copy">
+        <p class="eyebrow">Independent apps and games</p>
+        <h1>Made for someone, then made for you.</h1>
+        <p class="hero-lede">Leppert Labs is a one-person studio. Lauren Leppert designs, builds, tests, and looks after every app here, and each one started with someone specific: a coaster fan keeping count, a planner who wanted more room, and a gramma who wanted her Solitaire without the ads.</p>
+        <div class="actions">
+          <a class="button button-light" href="#apps">See the apps</a>
+          <a class="button button-ghost" href="/support/">Get support</a>
+        </div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        {% for app in apps %}
+        <div class="phone phone-{{ loop.index }}"><img src="{{ app.screenshot }}" alt="" width="{{ app.screenshotWidth }}" height="{{ app.screenshotHeight }}" {% if loop.index > 1 %}loading="lazy" {% endif %}decoding="async"></div>
+        {% endfor %}
+      </div>
+    </div>
+  </section>
+
+  <section id="apps" class="collection" aria-labelledby="apps-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">The collection</p>
+        <h2 id="apps-title">Three apps, each with its own job.</h2>
+      </div>
+      {% for app in apps %}
+      <article class="app-row app-{{ app.slug }}" aria-labelledby="{{ app.slug }}-name">
+        <div class="app-stage">
+          <span class="specimen" aria-hidden="true">No. {{ app.number }}</span>
+          <p class="stage-tagline" aria-hidden="true">{{ app.tagline }}</p>
+          <figure class="phone">
+            <img src="{{ app.screenshot }}" alt="{{ app.screenshotAlt }}" width="{{ app.screenshotWidth }}" height="{{ app.screenshotHeight }}" loading="lazy" decoding="async">
+          </figure>
+        </div>
+        <div class="app-info">
+          <div class="app-title">
+            <img class="app-icon" src="{{ app.icon }}" alt="" width="64" height="64" loading="lazy">
+            <div>
+              <h3 id="{{ app.slug }}-name">{{ app.name }}</h3>
+              <p class="app-kind">{{ app.kind }}</p>
+            </div>
+          </div>
+          <p class="status status-{{ app.statusKind }}"><span class="status-dot" aria-hidden="true"></span>{{ app.status }}<span class="status-platform"> · {{ app.platforms }}</span></p>
+          <p class="app-summary">{{ app.summary }}</p>
+          <ul class="app-points">
+            {% for point in app.points %}<li>{{ point }}</li>{% endfor %}
+          </ul>
+          <div class="actions">
+            {% if app.primary %}<a class="button" href="{{ app.primary.url }}">{{ app.primary.label }}</a>{% endif %}
+            <a class="button {% if app.primary %}button-quiet{% endif %}" href="{{ app.home.url }}">{{ app.home.label }}{% if app.external %} <span class="visually-hidden">(on coastory.app)</span>{% endif %}</a>
+          </div>
+          {% if not app.primary %}<p class="app-note">Not available for public download yet.</p>{% endif %}
+          <p class="app-meta"><a href="{{ app.supportUrl }}">{{ app.name }} support</a><a href="{{ app.privacyUrl }}">{{ app.name }} privacy policy</a></p>
+        </div>
+      </article>
+      {% endfor %}
+    </div>
+  </section>
+
+  <section id="about" class="about" aria-labelledby="about-title">
+    <div class="wrap about-inner">
+      <div>
+        <p class="eyebrow">About</p>
+        <h2 id="about-title">One person, start to finish.</h2>
+      </div>
+      <div class="about-copy">
+        <p>Leppert Labs LLC is Lauren Leppert’s company. She has spent more than a decade in software quality, so testing is part of how each app gets made, not a step tacked on at the end.</p>
+        <p>There is no team behind the curtain. The person who reads your email about an app is the person who built it.</p>
+        <a class="text-link" href="{{ site.founderUrl }}">More about Lauren at laurenleppert.com</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact-band" aria-labelledby="contact-title">
+    <div class="wrap contact-inner">
+      <div>
+        <h2 id="contact-title">Question about an app?</h2>
+        <p>Email is the best way to reach Leppert Labs. Include the app name and what happened, and Lauren will take a look.</p>
+      </div>
+      <div class="actions">
+        <a class="button" href="mailto:{{ site.email }}">{{ site.email }}</a>
+        <a class="button button-quiet" href="/support/">All support options</a>
+      </div>
+    </div>
+  </section>
+</main>

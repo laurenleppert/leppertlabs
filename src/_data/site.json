@@ -1,0 +1,15 @@
+{
+  "name": "Leppert Labs",
+  "legalName": "Leppert Labs LLC",
+  "url": "https://leppertlabs.com",
+  "title": "Leppert Labs | Independent apps and games",
+  "description": "Leppert Labs makes independent apps and games, designed, built, and tested by Lauren Leppert. Meet Coastory, Rooklet, and Games for Gramma.",
+  "email": "lauren@leppertlabs.com",
+  "phone": "+1 513-440-9909",
+  "phoneHref": "tel:+15134409909",
+  "address": ["Leppert Labs LLC", "6545 Market Ave. North, STE 100", "Canton, OH 44721", "USA"],
+  "founder": "Lauren Leppert",
+  "founderUrl": "https://laurenleppert.com/",
+  "image": "/images/social-preview.png",
+  "imageAlt": "Leppert Labs. Independent apps and games by Lauren Leppert."
+}

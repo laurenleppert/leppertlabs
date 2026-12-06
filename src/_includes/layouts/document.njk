@@ -1,0 +1,25 @@
+---
+layout: layouts/base.njk
+---
+<main id="main" class="doc-page" tabindex="-1">
+  <div class="wrap doc-wrap">
+    {% if appName %}
+    <p class="crumbs"><a href="{{ appUrl }}"><img src="{{ appIcon }}" alt="" width="28" height="28">{{ appName }}</a></p>
+    {% endif %}
+    <article class="doc">
+      <header class="doc-head">
+        <h1>{{ heading or title }}</h1>
+        {% if intro %}<p class="doc-intro">{{ intro }}</p>{% endif %}
+        {% if updated %}<p class="doc-date">{{ updated }}</p>{% endif %}
+      </header>
+      <div class="prose">{{ content | safe }}</div>
+    </article>
+    {% if appName %}
+    <nav class="doc-siblings" aria-label="{{ appName }} pages">
+      <a href="{{ appUrl }}"{% if page.url == appUrl %} aria-current="page"{% endif %}>About {{ appName }}</a>
+      <a href="{{ supportUrl }}"{% if page.url == supportUrl %} aria-current="page"{% endif %}>Support</a>
+      <a href="{{ privacyUrl }}"{% if page.url == privacyUrl %} aria-current="page"{% endif %}>Privacy policy</a>
+    </nav>
+    {% endif %}
+  </div>
+</main>

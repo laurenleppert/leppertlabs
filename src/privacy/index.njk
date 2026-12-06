@@ -1,0 +1,50 @@
+---
+layout: layouts/base.njk
+title: Privacy | Leppert Labs
+description: Privacy information for the Leppert Labs website, and links to the privacy policy for each Leppert Labs app.
+---
+<main id="main" class="doc-page" tabindex="-1">
+  <div class="wrap doc-wrap">
+    <header class="page-head">
+      <p class="eyebrow">Privacy</p>
+      <h1>Privacy at Leppert Labs.</h1>
+      <p class="doc-intro">Each app has its own privacy policy, because each app handles information differently. This page lists them, then explains how this website works.</p>
+    </header>
+
+    <section aria-labelledby="app-policies">
+      <h2 id="app-policies" class="list-title">App privacy policies</h2>
+      <ul class="policy-list">
+        {% for app in apps %}
+        <li>
+          <a href="{{ app.privacyUrl }}"><img class="app-icon" src="{{ app.icon }}" alt="" width="40" height="40"><span><strong>{{ app.name }} privacy policy</strong>{% if app.external %}<span class="link-host">Published on coastory.app</span>{% endif %}</span></a>
+        </li>
+        {% endfor %}
+      </ul>
+    </section>
+
+    <article id="website" class="doc" aria-labelledby="website-title">
+      <header class="doc-head">
+        <h2 id="website-title" class="doc-subtitle">This website</h2>
+        <p class="doc-date">Last updated 6 December 2026</p>
+      </header>
+      <div class="prose">
+        <p>This notice covers leppertlabs.com. It is run by Leppert Labs LLC. It does not cover the apps, which have their own policies above.</p>
+
+        <h3>What the site does</h3>
+        <p>The site is a set of static pages. There are no accounts, forms, comments, cookies, advertising, analytics, or tracking scripts, and the pages run no JavaScript. The fonts are served from this site rather than from a font service.</p>
+
+        <h3>Hosting</h3>
+        <p>The site is hosted by GitHub Pages. Like most web hosts, GitHub receives the technical information your browser sends when you load a page, such as your IP address, and may keep logs of it for security and to keep the service running. GitHub handles that information under its own privacy statement. Leppert Labs does not receive visitor logs or use them to identify visitors.</p>
+
+        <h3>Email and phone</h3>
+        <p>If you email or call, Leppert Labs receives your address or number and whatever you choose to share. It is used to reply and to look into the issue you describe, and kept only as long as it is needed for that. The email and phone service providers process those messages under their own policies. You can ask for correspondence you sent to be deleted.</p>
+
+        <h3>Links to other sites</h3>
+        <p>Some links go to other services, such as coastory.app, the App Store, Google Play, TestFlight, and Google Groups. Those services have their own privacy policies.</p>
+
+        <h3>Questions</h3>
+        <p>For a privacy question or request, email <a href="mailto:{{ site.email }}">{{ site.email }}</a>.</p>
+      </div>
+    </article>
+  </div>
+</main>

@@ -1,0 +1,17 @@
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div class="footer-id">
+      <a class="wordmark wordmark-small" href="/">{% include "partials/mark.njk" %}<span>Leppert Labs</span></a>
+      <p>Independent apps and games by <a href="{{ site.founderUrl }}">Lauren Leppert</a>.</p>
+      <p class="footer-legal">© {{ buildYear }} {{ site.legalName }}, an Ohio limited liability company.</p>
+    </div>
+    <nav aria-label="Footer">
+      <ul class="footer-links">
+        {% for app in apps %}<li><a href="{{ app.home.url if not app.external else app.home.url }}">{{ app.name }}</a></li>{% endfor %}
+        <li><a href="/support/">Support</a></li>
+        <li><a href="/privacy/">Privacy</a></li>
+        <li><a href="mailto:{{ site.email }}">{{ site.email }}</a></li>
+      </ul>
+    </nav>
+  </div>
+</footer>

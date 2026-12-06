@@ -1,0 +1,105 @@
+---
+layout: layouts/base.njk
+title: "Games for Gramma: familiar games, nothing in the way | Leppert Labs"
+description: Games for Gramma gathers Solitaire, Crossword, Word Search, Checkers, and more in one calm Android app. Free, with no ads, nothing to buy, and no account. Now in closed testing.
+bodyClass: product product-gramma
+games:
+  - name: Solitaire
+    text: Classic draw-one Klondike with Undo, and a Hint for when you’re stuck.
+  - name: Crossword
+    text: Small newspaper-style puzzles and themed ones, with big letter keys and no clock.
+  - name: Word Search
+    text: A fresh puzzle of everyday words each time, in Gentle, Medium, or Tricky.
+  - name: Five Dice
+    text: The familiar five-dice score card game.
+  - name: Checkers
+    text: Play against the phone, and take a move back if you change your mind.
+  - name: Picture Pairs
+    text: Turn over cards and find the matches.
+    kids: true
+  - name: Go Fish
+    text: A friendly hand against Otto the otter.
+    kids: true
+  - name: Coloring Book
+    text: Color a page or draw on blank paper, then pin it to the Fridge.
+    kids: true
+---
+<main id="main" tabindex="-1">
+  <section class="product-hero">
+    <div class="wrap product-hero-inner">
+      <div class="product-copy">
+        <p class="crumbs"><a href="/#apps">All apps</a></p>
+        <div class="product-brand">
+          <img class="app-icon" src="{{ appIcon }}" alt="" width="64" height="64">
+          <div>
+            <p class="product-name">Games for Gramma</p>
+            <p class="status status-testing"><span class="status-dot" aria-hidden="true"></span>In closed testing on Google Play</p>
+          </div>
+        </div>
+        <h1>Familiar games, with nothing in the way.</h1>
+        <p class="lede">Lauren made Games for Gramma for her gramma, who likes a hand of Solitaire and did not like the ads and surprise settings that came with it. It became one calm place for the games she already knows, plus a few to share with the grandkids.</p>
+        <ul class="fact-chips" aria-label="At a glance">
+          <li>Free</li>
+          <li>No ads</li>
+          <li>Nothing to buy</li>
+          <li>No account</li>
+          <li>Plays offline</li>
+          <li>Android 8.0 or newer</li>
+        </ul>
+        <p class="availability"><strong>Not available for public download yet.</strong> Games for Gramma is in a closed test on Google Play. This page will link to the store once anyone can install it.</p>
+      </div>
+      <figure class="phone product-phone">
+        <img src="/images/apps/gramma-picker-2026-12-06.jpg" alt="The Games for Gramma game shelf, with Solitaire, Picture Pairs, Five Dice, Checkers, Word Search, Crossword, Go Fish, and Coloring Book" width="600" height="1299">
+      </figure>
+    </div>
+  </section>
+
+  <section class="wrap games" aria-labelledby="games-title">
+    <div class="section-head">
+      <h2 id="games-title">Eight games on one shelf.</h2>
+      <p>Each game saves itself, so you can put the phone down and pick up where you left off.</p>
+    </div>
+    <ul class="game-list">
+      {% for game in games %}
+      <li>
+        <h3>{{ game.name }}</h3>
+        <p>{{ game.text }}</p>
+        {% if game.kids %}<p class="kid-badge"><span aria-hidden="true">★</span> Great for kids</p>{% endif %}
+      </li>
+      {% endfor %}
+    </ul>
+  </section>
+
+  <section class="wrap gallery-section" aria-labelledby="gallery-title">
+    <h2 id="gallery-title" class="visually-hidden">Screens from Games for Gramma</h2>
+    <div class="gallery" tabindex="0" aria-label="Screens from Games for Gramma, scrollable">
+      <figure class="phone"><img src="/images/apps/gramma-solitaire-2026-12-06.jpg" alt="Solitaire at the start of a hand, with one line of advice about which card to move" width="600" height="1299" loading="lazy" decoding="async"><figcaption>Solitaire tells you what you can tap next.</figcaption></figure>
+      <figure class="phone"><img src="/images/apps/gramma-crossword-2026-12-06.jpg" alt="A small crossword with its clue and large letter keys" width="600" height="1299" loading="lazy" decoding="async"><figcaption>Crosswords use big letter keys of their own.</figcaption></figure>
+      <figure class="phone"><img src="/images/apps/gramma-gofish-2026-12-06.jpg" alt="Go Fish with Otto the otter, cards in the pond, and three picture cards in hand" width="600" height="1299" loading="lazy" decoding="async"><figcaption>Go Fish with Otto, great for kids.</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="wrap easy" aria-labelledby="easy-title">
+    <h2 id="easy-title">Made to be easy to come back to.</h2>
+    <ul class="easy-list">
+      <li><strong>Large print and big buttons.</strong> The games follow your phone’s text size.</li>
+      <li><strong>One line tells you what to tap.</strong> No hunting through menus to find your place.</li>
+      <li><strong>No clock on the puzzles.</strong> Nobody is rushing you.</li>
+      <li><strong>Nothing to worry about.</strong> No ads, no in-app purchases, no sign-in, and the app asks for no Android permissions.</li>
+    </ul>
+  </section>
+
+  <section class="contact-band" aria-labelledby="gramma-contact">
+    <div class="wrap contact-inner">
+      <div>
+        <h2 id="gramma-contact">Questions about Games for Gramma?</h2>
+        <p>Lauren reads every message about the games.</p>
+      </div>
+      <div class="actions">
+        <a class="button" href="mailto:{{ site.email }}?subject=Games%20for%20Gramma">Email about the games</a>
+        <a class="button button-quiet" href="{{ supportUrl }}">Support</a>
+        <a class="button button-quiet" href="{{ privacyUrl }}">Privacy policy</a>
+      </div>
+    </div>
+  </section>
+</main>

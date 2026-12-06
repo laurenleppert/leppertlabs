@@ -1,0 +1,56 @@
+---
+layout: layouts/base.njk
+title: Support and contact | Leppert Labs
+description: Get help with Coastory, Rooklet, or Games for Gramma, and find contact details for Leppert Labs LLC.
+---
+<main id="main" class="doc-page" tabindex="-1">
+  <div class="wrap">
+    <header class="page-head">
+      <p class="eyebrow">Support</p>
+      <h1>How to get help.</h1>
+      <p class="doc-intro">Pick your app for its help page and privacy policy. For anything else, email is the best way to reach Leppert Labs.</p>
+    </header>
+
+    <ul class="support-grid">
+      {% for app in apps %}
+      <li class="support-card app-{{ app.slug }}">
+        <div class="app-title">
+          <img class="app-icon" src="{{ app.icon }}" alt="" width="48" height="48">
+          <div>
+            <h2>{{ app.name }}</h2>
+            <p class="status status-{{ app.statusKind }}"><span class="status-dot" aria-hidden="true"></span>{{ app.status }}</p>
+          </div>
+        </div>
+        <ul class="link-list">
+          <li><a href="{{ app.supportUrl }}">{{ app.name }} support{% if app.external %}<span class="link-host">on coastory.app</span>{% endif %}</a></li>
+          <li><a href="{{ app.privacyUrl }}">{{ app.name }} privacy policy{% if app.external %}<span class="link-host">on coastory.app</span>{% endif %}</a></li>
+        </ul>
+        {% if app.external %}<p class="card-note">Coastory has its own website and support address. Its help pages are the fastest route.</p>{% endif %}
+      </li>
+      {% endfor %}
+    </ul>
+
+    <section class="contact-details" aria-labelledby="contact-title">
+      <h2 id="contact-title">Contact Leppert Labs</h2>
+      <dl>
+        <div>
+          <dt>Email</dt>
+          <dd><a href="mailto:{{ site.email }}">{{ site.email }}</a><span class="dd-note">The best way to reach Leppert Labs about an app or a privacy request.</span></dd>
+        </div>
+        <div>
+          <dt>Phone</dt>
+          <dd><a href="{{ site.phoneHref }}">{{ site.phone }}</a><span class="dd-note">Company line. For help with an app, please email.</span></dd>
+        </div>
+        <div>
+          <dt>Correspondence address</dt>
+          <dd><address>{% for line in site.address %}{{ line }}{% if not loop.last %}<br>{% endif %}{% endfor %}</address><span class="dd-note">For mail only. This is a business correspondence address, not an office open to visitors.</span></dd>
+        </div>
+      </dl>
+    </section>
+
+    <section class="store-names" aria-labelledby="store-names-title">
+      <h2 id="store-names-title">Looking for these apps in a store?</h2>
+      <p>On the App Store, Lauren’s apps are listed under <strong>Lauren Leppert</strong>. On Google Play they are listed under the developer name <strong>Velocicoder</strong>. Both names belong to Lauren, the person behind Leppert Labs.</p>
+    </section>
+  </div>
+</main>
