@@ -39,3 +39,6 @@ Eleventy 2 + Nunjucks → GitHub Pages, custom domain via `CNAME`. See README fo
 
 Lauren chose a "quiet storefront": products for general consumers, made in her own time, with a little first-person voice. Keep it modest and lean. Nothing may suggest the studio is for hire, a team, or connected to her day job. Coastory is the featured row; Games for Gramma is a compact card until it is publicly installable. Lauren rejected the purple grid hero and any self-introduction or justification on the homepage: it opens straight on an “Apps and games” shelf. There is no About section; the footer line is enough. Under the “Apps and games” heading sits one short, warm origin note (roller coasters became Coastory, a Christmas present for Gramma, more to come); Lauren asked for it on 6 December 2026. Keep it brief and about the apps, not a self-introduction.
 - Spelling: the app is **Games for Gramma** (that is how Lauren's grandmother spells it). Everywhere else, write **grandma**.
+
+## Phone number
+The business phone is hidden (`showPhone: false` in `src/_data/site.json`) until Lauren has tested calls to it. Flip it to `true` to show it on /support/ again.

@@ -37,10 +37,12 @@ description: Get help with Coastory or Games for Gramma, and find contact detail
           <dt>Email</dt>
           <dd><a href="mailto:{{ site.email }}">{{ site.email }}</a><span class="dd-note">The best way to reach Leppert Labs about an app or a privacy request.</span></dd>
         </div>
+        {% if site.showPhone %}
         <div>
           <dt>Phone</dt>
           <dd><a href="{{ site.phoneHref }}">{{ site.phone }}</a><span class="dd-note">Company line. For help with an app, please email.</span></dd>
         </div>
+        {% endif %}
         <div>
           <dt>Correspondence address</dt>
           <dd><address>{% for line in site.address %}{{ line }}{% if not loop.last %}<br>{% endif %}{% endfor %}</address><span class="dd-note">For mail only. This is a business correspondence address, not an office open to visitors.</span></dd>

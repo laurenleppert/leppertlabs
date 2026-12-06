@@ -5,6 +5,7 @@
   "title": "Leppert Labs | Independent apps and games",
   "description": "Leppert Labs makes independent apps and games, designed, built, and tested by Lauren Leppert. Meet Coastory and Games for Gramma.",
   "email": "lauren@leppertlabs.com",
+  "showPhone": false,
   "phone": "+1 513-440-9909",
   "phoneHref": "tel:+15134409909",
   "address": ["Leppert Labs LLC", "6545 Market Ave. North, STE 100", "Canton, OH 44721", "USA"],
