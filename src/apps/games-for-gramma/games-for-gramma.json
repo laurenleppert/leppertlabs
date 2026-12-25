@@ -1,9 +1,9 @@
 {
-  "appName": "Games for Grandma",
+  "appName": "Gramberry",
   "appSlug": "games-for-gramma",
   "appUrl": "/apps/games-for-gramma/",
   "supportUrl": "/apps/games-for-gramma/support/",
   "privacyUrl": "/apps/games-for-gramma/privacy/",
-  "appIcon": "/images/apps/gramma-icon.png",
+  "appIcon": "/images/apps/gramberry-icon.png",
   "navSection": "apps"
 }

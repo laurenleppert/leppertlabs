@@ -9,9 +9,9 @@ Rooklet is not on Leppert Labs: Lauren decided on 6 December 2026 not to adverti
 | URL | Page |
 | --- | --- |
 | `https://leppertlabs.com/` | Home: app collection (`#apps`), about (`#about`), contact |
-| `https://leppertlabs.com/apps/games-for-gramma/` | Games for Gramma overview |
-| `https://leppertlabs.com/apps/games-for-gramma/support/` | Games for Gramma support |
-| `https://leppertlabs.com/apps/games-for-gramma/privacy/` | Games for Gramma privacy policy (new public copy) |
+| `https://leppertlabs.com/apps/games-for-gramma/` | Gramberry overview |
+| `https://leppertlabs.com/apps/games-for-gramma/support/` | Gramberry support |
+| `https://leppertlabs.com/apps/games-for-gramma/privacy/` | Gramberry privacy policy (new public copy) |
 | `https://leppertlabs.com/support/` | Support index and company contact details |
 | `https://leppertlabs.com/privacy/` | Privacy index; website notice at `#website` |
 

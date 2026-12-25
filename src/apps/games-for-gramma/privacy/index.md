@@ -1,11 +1,11 @@
 ---
 layout: layouts/document.njk
-title: Games for Grandma privacy policy | Leppert Labs
-heading: Games for Grandma privacy policy
-description: How Games for Grandma handles saved games and drawings, app stores, and support messages. No account, no ads, and no data collected from players.
-updated: Last updated 23 December 2026
+title: Gramberry privacy policy | Leppert Labs
+heading: Gramberry privacy policy
+description: How Gramberry handles saved games and drawings, app stores, and support messages. No account, no ads, and no data collected from players.
+updated: Last updated 25 December 2026
 ---
-Games for Grandma, first called Games for Gramma, is made by Lauren Leppert, the developer behind Leppert Labs. It is available for Android on Google Play, where it is currently listed under the developer name Velocicoder. This policy covers the Android and iPhone versions of the app. You can play without creating an account or connecting to the internet.
+Gramberry, first called Games for Gramma and then Games for Grandma, is made by Lauren Leppert, the developer behind Leppert Labs. It is available for Android on Google Play, where it is currently listed under the developer name Velocicoder. This policy covers the Android and iPhone versions of the app. You can play without creating an account or connecting to the internet.
 
 ## Game progress
 
@@ -19,7 +19,7 @@ On Android you can erase saved progress and preferences by clearing the app’s 
 
 ## Backups
 
-Android cloud backup is turned off for Games for Grandma, so saved games are not included in your Google backup. On newer Android versions, a direct transfer from an old phone to a new one may still copy app data, depending on how the new phone is set up.
+Android cloud backup is turned off for Gramberry, so saved games are not included in your Google backup. On newer Android versions, a direct transfer from an old phone to a new one may still copy app data, depending on how the new phone is set up.
 
 On iPhone, saved games and drawings are included in your phone’s own iCloud or computer backup, if you have backups turned on, so a new iPhone can keep them. That backup belongs to your Apple account; the developer cannot see it.
 

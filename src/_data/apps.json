@@ -34,24 +34,27 @@
   {
     "slug": "games-for-gramma",
     "number": "02",
-    "name": "Games for Gramma",
+    "name": "Gramberry",
     "tagline": "Familiar games, nothing in the way.",
     "kind": "Game collection",
-    "status": "In closed testing on Google Play",
-    "statusKind": "testing",
+    "status": "On Google Play",
+    "statusKind": "live",
     "platforms": "Android",
     "summary": "Solitaire, word puzzles, and other familiar games in one calm place, made first for my grandma. Free, with no ads and nothing to buy.",
     "points": [
-      "Eight games, including Solitaire, Crossword, Word Search, and Checkers.",
+      "More than 30 games, including Solitaire, Crossword, Mystery Word, and Checkers.",
       "Large, clear buttons and no clocks on the puzzles.",
-      "Picture Pairs, Go Fish, and a Coloring Book to share with grandkids."
+      "Memory Match, Go Fish, and a Coloring Book to share with grandkids."
     ],
-    "icon": "/images/apps/gramma-icon.png",
-    "screenshot": "/images/apps/gramma-picker-2026-12-06.jpg",
+    "icon": "/images/apps/gramberry-icon.png",
+    "screenshot": "/images/apps/gramberry-home-2026-12-24.jpg",
     "screenshotWidth": 600,
     "screenshotHeight": 1299,
-    "screenshotAlt": "The Games for Gramma game shelf, with Solitaire, Picture Pairs, Five Dice, Checkers, Word Search, Crossword, Go Fish, and Coloring Book",
-    "primary": null,
+    "screenshotAlt": "The Gramberry home screen, with Keep playing, today’s puzzles, and boxes of games",
+    "primary": {
+      "label": "Get Gramberry on Google Play",
+      "url": "https://play.google.com/store/apps/details?id=com.laurenleppert.gamesforgramma"
+    },
     "home": {
       "label": "About the games",
       "url": "/apps/games-for-gramma/"
