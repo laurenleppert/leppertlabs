@@ -15,7 +15,7 @@ npm run check      # checks the built site: links, anchors, metadata, image alt 
 
 | Location | Purpose |
 | --- | --- |
-| `src/index.njk` | Home: an “Apps and games” shelf with Coastory featured and Games for Gramma as a compact card, then contact |
+| `src/index.njk` | Home: an “Apps and games” shelf with Coastory featured and Gramberry as a compact card, then contact |
 | `src/apps/<slug>/` | Product page, `support/`, `privacy/`, and a directory data file |
 | `src/support/`, `src/privacy/` | Support index with company contact details; privacy index and website notice |
 | `src/_data/site.json` | Name, legal name, email, phone, correspondence address, URLs |
@@ -29,4 +29,4 @@ npm run check      # checks the built site: links, anchors, metadata, image alt 
 
 ## Adding an app
 
-Add an entry to `src/_data/apps.json`, then a folder under `src/apps/` following Games for Gramma. Only link to a store or download page that a member of the public can actually install from. Run `npm run build && npm run check` and look at the pages at phone and desktop widths in both themes before publishing.
+Add an entry to `src/_data/apps.json`, then a folder under `src/apps/` following Gramberry (`games-for-gramma`). Only link to a store or download page that a member of the public can actually install from. Run `npm run build && npm run check` and look at the pages at phone and desktop widths in both themes before publishing.

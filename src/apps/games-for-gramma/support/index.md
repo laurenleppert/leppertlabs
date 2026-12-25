@@ -1,13 +1,13 @@
 ---
 layout: layouts/document.njk
-title: Games for Grandma support | Leppert Labs
-heading: Help with Games for Grandma
-description: Contact Leppert Labs with questions or feedback about Games for Grandma, a collection of familiar games for Android.
+title: Gramberry support | Leppert Labs
+heading: Help with Gramberry
+description: Contact Leppert Labs with questions or feedback about Gramberry, a collection of familiar games for Android.
 intro: If something is confusing, broken, or just not quite right, I’d like to hear about it.
 ---
 ## Get in touch
 
-Email [{{ site.email }}](mailto:{{ site.email }}?subject=Games%20for%20Grandma). Games for Grandma is made by Lauren Leppert at Leppert Labs, so your message comes to me. If you’re helping someone else with the games, that’s welcome too.
+Email [{{ site.email }}](mailto:{{ site.email }}?subject=Gramberry). Gramberry is made by Lauren Leppert at Leppert Labs, so your message comes to me. If you’re helping someone else with the games, that’s welcome too.
 
 You can also choose **Send feedback** in the app’s settings. It opens your own email app with a message you can read and change before you send it.
 
@@ -24,9 +24,9 @@ A screenshot can help. Please leave out anything personal you don’t want to sh
 
 ## Common questions
 
-**How can I get it?** Games for Grandma is free [on Google Play](https://play.google.com/store/apps/details?id=com.laurenleppert.gamesforgramma) for phones with Android 8.0 or newer. There are no ads and nothing to buy.
+**How can I get it?** Gramberry is free [on Google Play](https://play.google.com/store/apps/details?id=com.laurenleppert.gamesforgramma) for phones with Android 8.0 or newer. There are no ads and nothing to buy.
 
-**Is this the same app as Games for Gramma?** Yes. It has a new name, and your saved games stay where they are when you update.
+**Is this the same app as Games for Gramma or Games for Grandma?** Yes. It has a new name, Gramberry, and your saved games stay where they are when you update.
 
 **Where are my saved games kept?** On the phone, inside the app. There is no account and no copy online, so saved games can’t be restored from a server.
 

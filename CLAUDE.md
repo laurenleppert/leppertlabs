@@ -13,7 +13,7 @@ Eleventy 2 + Nunjucks → GitHub Pages, custom domain via `CNAME`. See README fo
 
 - **Coastory**: released on iOS and Android. Link to `https://coastory.app/get` and its existing support and policy pages. Do not edit coastory.app, change its contact arrangements (`support@coastory.app`), or announce Coastory Gold, prices, or dates.
 - **Rooklet** is deliberately **not** on this site (Lauren, 6 December 2026: unlikely to be released). Its pages stay on laurenleppert.com. Do not add it back without asking.
-- **Games for Gramma**: present it modestly; Coastory is the flagship. Free, no ads or in-app purchases, Android 8.0+, in Google Play closed testing. **No download button** until a public install link exists.
+- **Gramberry** (first Games for Gramma, then Games for Grandma; its pages keep the `games-for-gramma` address, which the store listings link to): present it modestly; Coastory is the flagship. Free, no ads or in-app purchases, Android 8.0+, publicly released on Google Play (Lauren, 24 December 2026).
 - Other projects are under wraps until Lauren says they are ready. Do not announce them. No invented ratings, download counts, testimonials, awards, or features.
 
 ## Contact details
@@ -37,8 +37,8 @@ Eleventy 2 + Nunjucks → GitHub Pages, custom domain via `CNAME`. See README fo
 
 ## Homepage tone (6 December 2026)
 
-Lauren chose a "quiet storefront": products for general consumers, made in her own time, with a little first-person voice. Keep it modest and lean. Nothing may suggest the studio is for hire, a team, or connected to her day job. Coastory is the featured row; Games for Gramma is a compact card until it is publicly installable. Lauren rejected the purple grid hero and any self-introduction or justification on the homepage: it opens straight on an “Apps and games” shelf. There is no About section; the footer line is enough. Under the “Apps and games” heading sits one short, warm origin note (roller coasters became Coastory, a Christmas present for Gramma, more to come); Lauren asked for it on 6 December 2026. Keep it brief and about the apps, not a self-introduction.
-- Spelling: the app is **Games for Gramma** (that is how Lauren's grandmother spells it). Everywhere else, write **grandma**.
+Lauren chose a "quiet storefront": products for general consumers, made in her own time, with a little first-person voice. Keep it modest and lean. Nothing may suggest the studio is for hire, a team, or connected to her day job. Coastory is the featured row; Gramberry is a compact card. Lauren rejected the purple grid hero and any self-introduction or justification on the homepage: it opens straight on an “Apps and games” shelf. There is no About section; the footer line is enough. Under the “Apps and games” heading sits one short, warm origin note (roller coasters became Coastory, a Christmas present for Gramma, more to come); Lauren asked for it on 6 December 2026. Keep it brief and about the apps, not a self-introduction.
+- Spelling: the app is **Gramberry**. Its first name was Games for Gramma (that is how Lauren's grandmother spells it). Everywhere else, write **grandma**.
 
 ## Phone number
 The business phone is hidden (`showPhone: false` in `src/_data/site.json`) until Lauren has tested calls to it. Flip it to `true` to show it on /support/ again.
